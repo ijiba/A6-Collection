@@ -1,0 +1,507 @@
+/* =========================================
+   A6 COLLECTION — BAGS PAGE
+========================================= */
+
+.bags-page {
+  width: 100%;
+  min-height: 100vh;
+  /* background: #f7f5f1;
+  color: #24211f; */
+  background: #f8f4f1;
+  color: #2a2522;
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.bags-nav {
+  width: 100%;
+  height: 82px;
+
+  padding: 0 5%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #f7f5f1;
+  border-bottom: 1px solid #dedbd5;
+
+  box-sizing: border-box;
+}
+
+.bags-logo {
+  color: #24211f;
+  text-decoration: none;
+
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+
+  letter-spacing: 3px;
+}
+
+.bags-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 42px;
+}
+
+.bags-nav-links a {
+  color: #77716b;
+  text-decoration: none;
+
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+
+  letter-spacing: 2.5px;
+
+  transition: color 0.3s ease;
+}
+
+.bags-nav-links a:hover {
+  color: #24211f;
+}
+
+.bags-nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.bags-nav-icons span {
+  color: #4e4944;
+
+  font-size: 17px;
+
+  cursor: pointer;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.bags-hero {
+  width: 100%;
+
+  min-height: 430px;
+
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 30px 5% 80px;
+
+  background: #eeeae4;
+}
+
+
+/* BACK HOME */
+
+.back-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  width: fit-content;
+
+  color: #6f6861;
+  text-decoration: none;
+
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+
+  letter-spacing: 2px;
+  text-transform: uppercase;
+
+  transition: color 0.3s ease;
+}
+
+.back-home span {
+  font-size: 17px;
+
+  transition: transform 0.3s ease;
+}
+
+.back-home:hover {
+  color: #24211f;
+}
+
+.back-home:hover span {
+  transform: translateX(-5px);
+}
+
+
+/* HERO TITLE */
+
+.bags-title {
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  padding-top: 25px;
+}
+
+.collection-label {
+  margin: 0 0 20px;
+
+  color: #8a827a;
+
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+
+  letter-spacing: 5px;
+  text-transform: uppercase;
+}
+
+.bags-title h1 {
+  margin: 0;
+
+  color: #292522;
+
+  font-family: Georgia, "Times New Roman", serif;
+
+  font-size: clamp(55px, 7vw, 90px);
+
+  font-weight: 400;
+
+  letter-spacing: -3px;
+
+  line-height: 1;
+}
+
+.collection-description {
+  max-width: 420px;
+
+  margin: 25px auto 0;
+
+  color: #817a73;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 13px;
+
+  line-height: 1.8;
+}
+
+
+/* =========================================
+   SHOP AREA
+========================================= */
+
+.bags-shop {
+  width: 90%;
+  max-width: 1500px;
+
+  margin: 0 auto;
+
+  padding: 70px 0 120px;
+}
+
+
+/* TOOLBAR */
+
+.shop-toolbar {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 35px;
+
+  padding-bottom: 18px;
+
+  border-bottom: 1px solid #ddd8d1;
+}
+
+.shop-toolbar p {
+  margin: 0;
+
+  color: #77716b;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 10px;
+
+  letter-spacing: 2px;
+
+  text-transform: uppercase;
+}
+
+.shop-toolbar select {
+  padding: 10px 30px 10px 5px;
+
+  border: none;
+  border-bottom: 1px solid #aaa39b;
+
+  background: transparent;
+
+  color: #5e5852;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 11px;
+
+  outline: none;
+
+  cursor: pointer;
+}
+
+
+/* =========================================
+   PRODUCT GRID
+========================================= */
+
+.bags-grid {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 55px 24px;
+}
+
+
+/* =========================================
+   PRODUCT CARD
+========================================= */
+
+.bag-card {
+  width: 100%;
+}
+
+.bag-image {
+  position: relative;
+
+  width: 100%;
+
+  height: 480px;
+
+  overflow: hidden;
+
+  background: #e8e3dc;
+}
+
+.bag-image img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  transition: transform 0.7s ease;
+}
+
+.bag-card:hover .bag-image img {
+  transform: scale(1.04);
+}
+
+
+/* WISHLIST */
+
+.wishlist {
+  position: absolute;
+
+  top: 18px;
+  right: 18px;
+
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 50%;
+
+  background: rgba(250, 248, 244, 0.92);
+
+  color: #393531;
+
+  font-size: 20px;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.wishlist:hover {
+  transform: scale(1.08);
+}
+
+
+/* =========================================
+   PRODUCT DETAILS
+========================================= */
+
+.bag-details {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: flex-start;
+
+  gap: 20px;
+
+  padding-top: 18px;
+}
+
+.bag-details h2 {
+  margin: 0 0 8px;
+
+  color: #302c29;
+
+  font-family: Georgia, "Times New Roman", serif;
+
+  font-size: 17px;
+
+  font-weight: 400;
+}
+
+.bag-details p {
+  margin: 0;
+
+  color: #77716b;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 12px;
+
+  letter-spacing: 0.5px;
+}
+
+
+/* VIEW PRODUCT */
+
+.view-product {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  padding-top: 2px;
+
+  color: #4e4842;
+
+  text-decoration: none;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 9px;
+
+  letter-spacing: 1.8px;
+
+  text-transform: uppercase;
+
+  white-space: nowrap;
+
+  transition: all 0.3s ease;
+}
+
+.view-product span {
+  font-size: 15px;
+
+  transition: transform 0.3s ease;
+}
+
+.view-product:hover {
+  color: #181614;
+}
+
+.view-product:hover span {
+  transform: translateX(5px);
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+  .bags-nav-links {
+    gap: 20px;
+  }
+
+  .bags-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .bag-image {
+    height: 430px;
+  }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .bags-nav {
+    height: 70px;
+    padding: 0 5%;
+  }
+
+  .bags-logo {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .bags-nav-links {
+    display: none;
+  }
+
+  .bags-nav-icons {
+    gap: 13px;
+  }
+
+  .bags-hero {
+    min-height: 380px;
+
+    padding: 25px 6% 60px;
+  }
+
+  .bags-title h1 {
+    font-size: 60px;
+  }
+
+  .collection-description {
+    max-width: 300px;
+    font-size: 12px;
+  }
+
+  .bags-shop {
+    width: 88%;
+    padding-top: 50px;
+  }
+
+  .bags-grid {
+    grid-template-columns: 1fr;
+
+    gap: 45px;
+  }
+
+  .bag-image {
+    height: 440px;
+  }
+
+  .bag-details {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
